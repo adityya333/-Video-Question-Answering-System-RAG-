@@ -44,6 +44,3 @@ Most of the work in this project is focused on preparing and retrieving the corr
 * `templates/` - HTML templates
 * `static/` - CSS files
 
-## Note
-
-This project was built to understand how a Retrieval-Augmented Generation (RAG) pipeline works from scratch by implementing each stage of the process, from transcription and embedding generation to semantic retrieval and response generation.
